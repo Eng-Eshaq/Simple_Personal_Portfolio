@@ -361,5 +361,11 @@
     <script>
       window.vsi && window.vsi();
     </script>
+    <!-- استدعاء المكتبة -->
+    <script type="module">
+      import { injectSpeedInsights } from "https://cdn.jsdelivr.net/npm/@vercel/speed-insights@latest/dist/index.js";
+      // استدعاء الدالة مرة واحدة
+      injectSpeedInsights();
+    </script>
   </body>
 </html>
